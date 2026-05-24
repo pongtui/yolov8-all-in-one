@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mask",
+      "points": [
+        [
+          22.614649681528658,
+          18.124203821656042
+        ],
+        [
+          569.7484076433121,
+          359.52547770700636
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_133.jpg",
+  "imageData": null,
+  "imageHeight": 363,
+  "imageWidth": 593
+}

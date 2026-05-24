@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mask",
+      "points": [
+        [
+          32.05128205128207,
+          205.76923076923077
+        ],
+        [
+          762.8205128205128,
+          616.025641025641
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_112.jpg",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

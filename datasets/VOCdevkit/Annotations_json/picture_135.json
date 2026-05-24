@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mask",
+      "points": [
+        [
+          56.255813953488364,
+          42.16279069767441
+        ],
+        [
+          586.4883720930233,
+          448.3643410852713
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_135.jpg",
+  "imageData": null,
+  "imageHeight": 482,
+  "imageWidth": 666
+}

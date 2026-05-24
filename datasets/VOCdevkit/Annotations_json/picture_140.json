@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mask",
+      "points": [
+        [
+          49.6551724137931,
+          32.4655172413793
+        ],
+        [
+          418.6206896551724,
+          408.32758620689657
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_140.jpg",
+  "imageData": null,
+  "imageHeight": 427,
+  "imageWidth": 640
+}

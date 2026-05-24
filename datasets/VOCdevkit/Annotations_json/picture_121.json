@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mask",
+      "points": [
+        [
+          14.088397790055248,
+          24.70994475138123
+        ],
+        [
+          491.43646408839777,
+          326.3674033149171
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_121.jpg",
+  "imageData": null,
+  "imageHeight": 345,
+  "imageWidth": 500
+}

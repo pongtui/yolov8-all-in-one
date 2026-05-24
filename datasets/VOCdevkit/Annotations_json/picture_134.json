@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "face mask",
+      "points": [
+        [
+          88.77450980392157,
+          14.408496732026155
+        ],
+        [
+          206.7483660130719,
+          173.8856209150327
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_134.jpg",
+  "imageData": null,
+  "imageHeight": 203,
+  "imageWidth": 305
+}

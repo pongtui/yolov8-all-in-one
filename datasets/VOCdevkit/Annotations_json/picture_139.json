@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mask",
+      "points": [
+        [
+          5.2732240437158655,
+          11.256830601092908
+        ],
+        [
+          500.9016393442623,
+          323.8251366120219
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_139.jpg",
+  "imageData": null,
+  "imageHeight": 340,
+  "imageWidth": 510
+}

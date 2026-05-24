@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "face",
+      "points": [
+        [
+          296.0,
+          44.5
+        ],
+        [
+          872.0,
+          836.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_031.jpg",
+  "imageData": null,
+  "imageHeight": 1537,
+  "imageWidth": 1024
+}

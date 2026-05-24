@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mask",
+      "points": [
+        [
+          11.538461538461519,
+          113.9423076923077
+        ],
+        [
+          585.5769230769231,
+          501.4423076923077
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_136.jpg",
+  "imageData": null,
+  "imageHeight": 600,
+  "imageWidth": 600
+}

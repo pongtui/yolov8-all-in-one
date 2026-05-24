@@ -1,0 +1,28 @@
+{
+  "version": "6.3.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "face mask",
+      "points": [
+        [
+          103.01886792452831,
+          2.6037735849056873
+        ],
+        [
+          328.1761006289308,
+          283.73584905660374
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\JPEGImages\\picture_094.jpg",
+  "imageData": null,
+  "imageHeight": 392,
+  "imageWidth": 440
+}
